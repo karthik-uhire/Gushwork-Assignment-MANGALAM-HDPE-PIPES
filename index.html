@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangalam HDPE Pipes — Premium PE100 Grade HDPE Pipes &amp; Fittings</title>
+  <meta name="description" content="Mangalam HDPE Pipes is a leading manufacturer of high-density polyethylene pipes and fittings. BIS, ISO and CE certified. Premium PE100 grade piping systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== STICKY HEADER (hidden by default, slides in after scrolling past hero) ===== -->
+  <header class="header header--sticky" id="stickyHeader" aria-label="Sticky navigation">
+    <div class="container header__inner">
+      <div class="header__logo">
+        <span class="header__logo-name">MANGALAM</span>
+        <span class="header__logo-sub">HDPE | PIPES</span>
+      </div>
+      <nav class="header__nav" aria-label="Main navigation (sticky)">
+        <ul class="header__nav-list">
+          <li><a href="#about" class="header__nav-link">About Us</a></li>
+          <li class="header__nav-dropdown">
+            <a href="#features" class="header__nav-link header__nav-link--dropdown">
+              Products
+              <svg class="header__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <ul class="header__dropdown-menu">
+              <li><a href="#features">Features</a></li>
+              <li><a href="#specs">Technical Specs</a></li>
+              <li><a href="#industries">Industries</a></li>
+              <li><a href="#process">Manufacturing</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="btn btn--primary header__cta" data-scroll-to="contact">Contact Us</button>
+      <button class="header__hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="header__mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="header__mobile-list">
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Technical Specs</a></li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#process">Manufacturing</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== STATIC TOP HEADER (visible on page load, scrolls away) ===== -->
+  <header class="header header--static" id="staticHeader" aria-label="Main navigation">
+    <div class="container header__inner">
+      <div class="header__logo">
+        <span class="header__logo-name">MANGALAM</span>
+        <span class="header__logo-sub">HDPE | PIPES</span>
+      </div>
+      <nav class="header__nav" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li><a href="#about" class="header__nav-link">About Us</a></li>
+          <li class="header__nav-dropdown">
+            <a href="#features" class="header__nav-link header__nav-link--dropdown">
+              Products
+              <svg class="header__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </a>
+            <ul class="header__dropdown-menu">
+              <li><a href="#features">Features</a></li>
+              <li><a href="#specs">Technical Specs</a></li>
+              <li><a href="#industries">Industries</a></li>
+              <li><a href="#process">Manufacturing</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+      <button class="btn btn--primary header__cta" data-scroll-to="contact">Contact Us</button>
+      <button class="header__hamburger" id="hamburgerBtnStatic" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== BREADCRUMBS ===== -->
+    <div class="container breadcrumbs" aria-label="Breadcrumb">
+      <span>Products</span> &gt; <span class="breadcrumbs__current">HDPE Pipes &amp; Coils</span>
+    </div>
+
+    <!-- ===== HERO / FIRST FOLD ===== -->
+    <section id="home" class="hero container" aria-label="Product showcase">
+      <!-- LEFT: Image Carousel -->
+      <div class="hero__carousel">
+        <div class="carousel" id="carousel" role="region" aria-label="Product image carousel" aria-roledescription="carousel">
+          <div class="carousel__main-wrapper">
+            <img class="carousel__main-image" id="mainImage" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80" alt="Premium HDPE Pipe product" width="600" height="450">
+            <!-- Zoom result panel (Pattern B – magnifier preview beside image) -->
+            <div class="carousel__zoom-result" id="zoomResult" aria-hidden="true"></div>
+            <button class="carousel__arrow carousel__arrow--prev" id="prevBtn" aria-label="Previous image">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button class="carousel__arrow carousel__arrow--next" id="nextBtn" aria-label="Next image">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+            <!-- Zoom toggle icon -->
+            <button class="carousel__zoom-toggle" id="zoomToggle" aria-label="Toggle zoom" title="Toggle zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="16.5" y1="16.5" x2="22" y2="22"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+            </button>
+          </div>
+          <!-- Thumbnails -->
+          <div class="carousel__thumbnails" id="thumbnails" role="tablist" aria-label="Product image thumbnails">
+            <button class="carousel__thumb carousel__thumb--active" role="tab" aria-selected="true" aria-label="View product image 1" data-index="0">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="60">
+            </button>
+            <button class="carousel__thumb" role="tab" aria-selected="false" aria-label="View product image 2" data-index="1">
+              <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="60">
+            </button>
+            <button class="carousel__thumb" role="tab" aria-selected="false" aria-label="View product image 3" data-index="2">
+              <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="60">
+            </button>
+            <button class="carousel__thumb" role="tab" aria-selected="false" aria-label="View product image 4" data-index="3">
+              <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="60">
+            </button>
+            <button class="carousel__thumb" role="tab" aria-selected="false" aria-label="View product image 5" data-index="4">
+              <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=200&q=80" alt="" width="80" height="60">
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Product Info -->
+      <div class="hero__content">
+        <div class="hero__badges">
+          <span class="badge">
+            <svg class="badge__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+            BIS Certified
+          </span>
+          <span class="badge">
+            <svg class="badge__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+            ISO Certified
+          </span>
+          <span class="badge">
+            <svg class="badge__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            CE Certified
+          </span>
+        </div>
+
+        <h1 class="hero__title">Premium HDPE Pipes &amp; Coils for Modern Infrastructure</h1>
+
+        <ul class="hero__features-list">
+          <li>
+            <svg class="hero__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Leak-Proof Fusion Joints
+          </li>
+          <li>
+            <svg class="hero__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Chemical Resistance
+          </li>
+          <li>
+            <svg class="hero__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            50+ Year Service Life
+          </li>
+          <li>
+            <svg class="hero__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Flexible Installation
+          </li>
+        </ul>
+
+        <div class="hero__price-card">
+          <p class="hero__price-label">Price Range</p>
+          <p class="hero__price-value">₹4,80,000 – 7,90,000</p>
+          <div class="hero__tags">
+            <span class="tag tag--blue">Shipping: 6–12 days</span>
+            <span class="tag tag--yellow">Returns: If returned within 7 days</span>
+          </div>
+          <p class="hero__certs-text">Certifications: <strong>ISO Certified, BIS Certified</strong></p>
+        </div>
+
+        <div class="hero__actions">
+          <button class="btn btn--primary" data-scroll-to="contact">Get Custom Quote</button>
+          <button class="btn btn--outline" data-scroll-to="specs">
+            View Technical Specs
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== LOGO BAR ===== -->
+    <section class="logo-bar" aria-label="Trusted companies">
+      <div class="container">
+        <p class="logo-bar__text">Trusted by Hundreds of Companies Globally</p>
+        <div class="logo-bar__grid">
+          <span class="logo-bar__item">EUROFLEX</span>
+          <span class="logo-bar__item">AQUAFLOW</span>
+          <span class="logo-bar__item">PIPEPRO</span>
+          <span class="logo-bar__item">INFRATECH</span>
+          <span class="logo-bar__item">CIVILPIPE</span>
+          <span class="logo-bar__item">HYDROLINE</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TECHNICAL HIGHLIGHTS ===== -->
+    <section class="tech-highlights" aria-label="Technical highlights">
+      <div class="container tech-highlights__grid">
+        <div class="tech-highlights__card">
+          <h3 class="tech-highlights__label">Material</h3>
+          <p class="tech-highlights__value">Premium Grade PE100</p>
+        </div>
+        <div class="tech-highlights__card">
+          <h3 class="tech-highlights__label">Standards</h3>
+          <p class="tech-highlights__value">IS 4984, ISO 4427</p>
+        </div>
+        <div class="tech-highlights__card">
+          <h3 class="tech-highlights__label">Pressure</h3>
+          <p class="tech-highlights__value">PN 2.5 to PN 20</p>
+        </div>
+        <div class="tech-highlights__card">
+          <h3 class="tech-highlights__label">Life Span</h3>
+          <p class="tech-highlights__value">50+ Years</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT US ===== -->
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section__title">About Mangalam HDPE</h2>
+        <div class="about__grid">
+          <div class="about__text">
+            <p>Mangalam HDPE Pipes is a leading manufacturer of high-density polyethylene pipes and fittings located in Surat, Gujarat. With decades of manufacturing expertise, we supply premium PE100 grade piping systems to infrastructure, agriculture, oil &amp; gas, and industrial sectors across India and globally.</p>
+            <p>Our state-of-the-art facility, rigorous quality control, and commitment to international standards (BIS, ISO, CE) make us the trusted partner for mission-critical piping projects.</p>
+            <div class="about__stats">
+              <div class="about__stat">
+                <span class="about__stat-number">500+</span>
+                <span class="about__stat-label">Projects Delivered</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number">50+</span>
+                <span class="about__stat-label">Years Service Life</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number">25+</span>
+                <span class="about__stat-label">Countries Supplied</span>
+              </div>
+            </div>
+          </div>
+          <div class="about__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=800&q=80" alt="Mangalam HDPE manufacturing facility" width="560" height="340" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section id="features" class="section features" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section__title">Built to Last: Why Choose Mangalam HDPE?</h2>
+        <p class="section__subtitle">Our pipes offer unmatched performance across critical engineering metrics.</p>
+        <div class="features__grid">
+          <div class="features__card">
+            <div class="features__icon">🛡️</div>
+            <h3>High Durability</h3>
+            <p>Leak-proof and corrosion resistant for maximum longevity in harsh conditions.</p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">🌀</div>
+            <h3>Extreme Flexibility</h3>
+            <p>Easy installation even in difficult terrains and hilly areas with minimal joints.</p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">🌱</div>
+            <h3>Eco-Friendly</h3>
+            <p>100% recyclable material with zero toxic emissions during production and use.</p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">⚙️</div>
+            <h3>Precision Engineering</h3>
+            <p>Tight dimensional tolerances for consistent performance across all applications.</p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">🔬</div>
+            <h3>Lab Tested</h3>
+            <p>Every batch tested for hydrostatic strength and MRS compliance to standards.</p>
+          </div>
+          <div class="features__card">
+            <div class="features__icon">🚀</div>
+            <h3>Fast Delivery</h3>
+            <p>Large inventory with nationwide logistics for quick dispatch within 6–12 days.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TECHNICAL SPECIFICATIONS ===== -->
+    <section id="specs" class="section specs" aria-labelledby="specs-title">
+      <div class="container">
+        <h2 id="specs-title" class="section__title">Technical Specifications</h2>
+        <p class="section__subtitle">Comprehensive performance data demonstrating our commitment to quality and engineering excellence.</p>
+        <div class="specs__table-wrapper">
+          <table class="specs__table">
+            <thead>
+              <tr>
+                <th>Parameter</th>
+                <th>Specification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Pipe Diameter Range</td><td>20mm – 1200mm</td></tr>
+              <tr><td>Material Grade</td><td>PE100 / PE80</td></tr>
+              <tr><td>Pressure Rating</td><td>PN 2.5 to PN 20</td></tr>
+              <tr><td>Standards Compliance</td><td>IS 4984 : 2016, ISO 4427</td></tr>
+              <tr><td>Temperature Range</td><td>-40°C to +60°C</td></tr>
+              <tr><td>Color</td><td>Black with Blue Strip</td></tr>
+              <tr><td>MRS (Minimum Required Strength)</td><td>10 MPa (PE100)</td></tr>
+              <tr><td>SDR Range</td><td>SDR 7.4 – SDR 41</td></tr>
+              <tr><td>Surface Finish</td><td>Smooth (inside &amp; outside)</td></tr>
+              <tr><td>Joint Type</td><td>Butt Fusion / Electrofusion</td></tr>
+              <tr><td>Certifications</td><td>BIS, ISO 9001:2015, CE</td></tr>
+              <tr><td>Service Life</td><td>50+ Years</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INDUSTRIES / APPLICATIONS ===== -->
+    <section id="industries" class="section industries" aria-labelledby="industries-title">
+      <div class="container">
+        <h2 id="industries-title" class="section__title">Versatile Applications Across Industries</h2>
+        <p class="section__subtitle">From municipal water supply to oil &amp; gas pipelines, our HDPE pipes serve diverse sectors.</p>
+        <div class="industries__scroll">
+          <div class="industries__card">
+            <div class="industries__card-icon">💧</div>
+            <h3>Water Supply</h3>
+            <p>Municipal and rural water distribution networks.</p>
+          </div>
+          <div class="industries__card">
+            <div class="industries__card-icon">🌾</div>
+            <h3>Agriculture</h3>
+            <p>Irrigation, borewell, and drip systems.</p>
+          </div>
+          <div class="industries__card">
+            <div class="industries__card-icon">⛽</div>
+            <h3>Oil &amp; Gas</h3>
+            <p>Gas distribution and petroleum pipelines.</p>
+          </div>
+          <div class="industries__card">
+            <div class="industries__card-icon">🏗️</div>
+            <h3>Infrastructure</h3>
+            <p>Sewer, drainage, and cable ducting systems.</p>
+          </div>
+          <div class="industries__card">
+            <div class="industries__card-icon">⚡</div>
+            <h3>Power &amp; Telecom</h3>
+            <p>Cable protection and conduit applications.</p>
+          </div>
+          <div class="industries__card">
+            <div class="industries__card-icon">🏭</div>
+            <h3>Industrial</h3>
+            <p>Chemical processing and effluent treatment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MANUFACTURING PROCESS ===== -->
+    <section id="process" class="section process" aria-labelledby="process-title">
+      <div class="container">
+        <h2 id="process-title" class="section__title">Advanced HDPE Manufacturing Process</h2>
+        <p class="section__subtitle">Our 8-step manufacturing process ensures the highest quality at every stage.</p>
+        <div class="process__tabs" role="tablist" aria-label="Manufacturing process steps">
+          <button class="process__tab process__tab--active" role="tab" aria-selected="true" data-step="0">1. Raw Material</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="1">2. Extrusion</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="2">3. Sizing</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="3">4. Cooling</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="4">5. Printing</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="5">6. Cutting</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="6">7. Testing</button>
+          <button class="process__tab" role="tab" aria-selected="false" data-step="7">8. Packaging</button>
+        </div>
+        <div class="process__panel" id="processPanel" role="tabpanel">
+          <div class="process__content" data-step="0">
+            <h3>Step 1: Raw Material Preparation</h3>
+            <p>Premium PE100 grade resin is inspected for quality and fed into the hopper. Each batch is verified for MFR (Melt Flow Rate), density, and thermal stability before processing.</p>
+          </div>
+          <div class="process__content" data-step="1" hidden>
+            <h3>Step 2: Extrusion</h3>
+            <p>The raw material is heated and pushed through an annular die to form the pipe shape. Our precision extruders maintain consistent wall thickness and dimensional accuracy throughout production.</p>
+          </div>
+          <div class="process__content" data-step="2" hidden>
+            <h3>Step 3: Vacuum Sizing</h3>
+            <p>The hot pipe passes through a vacuum sizing tank where it is calibrated to exact dimensions. This step ensures uniform outer diameter and roundness as per IS/ISO standards.</p>
+          </div>
+          <div class="process__content" data-step="3" hidden>
+            <h3>Step 4: Spray Cooling</h3>
+            <p>Multi-stage spray cooling baths gradually bring the pipe to ambient temperature, preventing warping and ensuring structural integrity. Controlled cooling rate is critical for PE100 crystallization.</p>
+          </div>
+          <div class="process__content" data-step="4" hidden>
+            <h3>Step 5: Marking &amp; Printing</h3>
+            <p>Each pipe is laser-marked with product code, diameter, pressure class, manufacturing date, BIS license number, and batch traceability information for complete supply chain tracking.</p>
+          </div>
+          <div class="process__content" data-step="5" hidden>
+            <h3>Step 6: Precision Cutting</h3>
+            <p>Automated saws cut pipes to standard or custom lengths. Our planetary cutters deliver clean, perpendicular cuts without deforming the pipe ends, ensuring perfect butt-fusion joints.</p>
+          </div>
+          <div class="process__content" data-step="6" hidden>
+            <h3>Step 7: Quality Testing</h3>
+            <p>Every batch undergoes rigorous testing: hydrostatic pressure test, tensile strength, elongation at break, melt flow index, carbon black content, oxidation induction time (OIT), and dimensional checks.</p>
+          </div>
+          <div class="process__content" data-step="7" hidden>
+            <h3>Step 8: Packaging &amp; Dispatch</h3>
+            <p>Finished pipes are bundled, strapped, and loaded for dispatch. Coiled pipes are wound on drums. Full documentation including test certificates accompanies every consignment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PORTFOLIO / SOLUTIONS ===== -->
+    <section id="portfolio" class="section portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <h2 id="portfolio-title" class="section__title">Complete Piping Solutions Portfolio</h2>
+        <p class="section__subtitle">Explore our comprehensive range of HDPE piping solutions for every application.</p>
+        <div class="portfolio__grid">
+          <div class="portfolio__card">
+            <h3>HDPE Straight Pipes</h3>
+            <p>Available in 20mm to 1200mm diameter, PE80/PE100 grade, all pressure classes.</p>
+          </div>
+          <div class="portfolio__card">
+            <h3>HDPE Coils</h3>
+            <p>Flexible coiled pipes for easy transportation and installation in trenchless projects.</p>
+          </div>
+          <div class="portfolio__card">
+            <h3>Fittings &amp; Flanges</h3>
+            <p>Complete range: elbows, tees, reducers, flanges, stub-ends, and saddle fittings.</p>
+          </div>
+          <div class="portfolio__card">
+            <h3>Electrofusion Fittings</h3>
+            <p>Smart fittings with embedded heating elements for reliable, repeatable joints.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <h2 id="testimonials-title" class="section__title">What Our Clients Say</h2>
+        <div class="testimonials__grid">
+          <blockquote class="testimonials__card">
+            <p>"Mangalam HDPE delivered 40km of PE100 pipes for our municipal water project on time and under budget. Exceptional quality and service."</p>
+            <footer>
+              <strong>Rajesh Kumar</strong>
+              <span>Chief Engineer, Surat Municipal Corp.</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonials__card">
+            <p>"We've been sourcing from Mangalam for 5 years. Their consistency, test certificates, and after-sales support are industry-best."</p>
+            <footer>
+              <strong>Priya Sharma</strong>
+              <span>Procurement Head, AquaFlow Systems</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonials__card">
+            <p>"The PE100 pipes performed flawlessly in our gas distribution network. Zero leaks after 3 years of operation."</p>
+            <footer>
+              <strong>Anil Patel</strong>
+              <span>Project Director, Gujarat Gas Ltd.</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESOURCES ===== -->
+    <section class="section resources" aria-labelledby="resources-title">
+      <div class="container">
+        <h2 id="resources-title" class="section__title">Resources &amp; Downloads</h2>
+        <div class="resources__grid">
+          <div class="resources__card">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+            <h3>Product Catalogue</h3>
+            <p>Complete range with dimensions, pressure ratings, and pricing.</p>
+            <a href="#" class="resources__link">Download PDF →</a>
+          </div>
+          <div class="resources__card">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+            <h3>Technical Datasheet</h3>
+            <p>Detailed engineering specifications and test results.</p>
+            <a href="#" class="resources__link">Download PDF →</a>
+          </div>
+          <div class="resources__card">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+            <h3>Installation Guide</h3>
+            <p>Step-by-step guide for butt fusion and electrofusion jointing.</p>
+            <a href="#" class="resources__link">Download PDF →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 id="faq-title" class="section__title">Frequently Asked Questions</h2>
+        <div class="faq__list" id="faqList">
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              What is the service life of HDPE pipes?
+              <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq__answer" aria-hidden="true">
+              <p>Our PE100 grade HDPE pipes have a proven service life of 50+ years under normal operating conditions. They are highly resistant to corrosion, chemical attack, and biological growth, which ensures long-term performance.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              What certifications do Mangalam pipes hold?
+              <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq__answer" aria-hidden="true">
+              <p>All our pipes are BIS certified (IS 4984:2016), ISO 9001:2015 certified, and carry CE marking for European compliance. Each batch ships with a detailed test certificate.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              What diameter range is available?
+              <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq__answer" aria-hidden="true">
+              <p>We manufacture HDPE pipes from 20mm to 1200mm outer diameter. Both straight lengths (6m/12m) and coils are available depending on the diameter range.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              How are HDPE pipes joined?
+              <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq__answer" aria-hidden="true">
+              <p>HDPE pipes are joined using butt fusion welding (for larger diameters) or electrofusion fittings (for smaller diameters and repairs). Both methods create a monolithic, leak-proof joint stronger than the pipe itself.</p>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question" aria-expanded="false">
+              What is the lead time for orders?
+              <svg class="faq__chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <div class="faq__answer" aria-hidden="true">
+              <p>Standard sizes ship within 6–12 business days from our Surat facility. Custom sizes or large project orders may take 15–20 days. We maintain substantial ready stock for quick dispatch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact__wrapper">
+          <div class="contact__info">
+            <h2 id="contact-title" class="section__title section__title--left">Get in Touch</h2>
+            <p>Ready to discuss your piping requirements? Our technical team is here to help you select the right products for your project.</p>
+            <div class="contact__details">
+              <div class="contact__detail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Industrial Estate, Surat, Gujarat 395010</span>
+              </div>
+              <div class="contact__detail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span>+91 98765 43210</span>
+              </div>
+              <div class="contact__detail">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <span>sales@mangalamhdpe.com</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="contact__field">
+              <label for="contactName">Full Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Enter your name" required>
+            </div>
+            <div class="contact__field">
+              <label for="contactEmail">Email Address</label>
+              <input type="email" id="contactEmail" name="email" placeholder="Enter your email" required>
+            </div>
+            <div class="contact__field">
+              <label for="contactPhone">Phone Number</label>
+              <input type="tel" id="contactPhone" name="phone" placeholder="Enter your phone number">
+            </div>
+            <div class="contact__field">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="4" placeholder="Tell us about your requirements"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo-name">MANGALAM</span>
+        <span class="footer__logo-sub">HDPE | PIPES</span>
+        <p class="footer__desc">Leading manufacturer of premium PE100 grade HDPE pipes and fittings for infrastructure, agriculture, and industrial applications.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#specs">Specifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="#portfolio">HDPE Pipes</a></li>
+          <li><a href="#portfolio">HDPE Coils</a></li>
+          <li><a href="#portfolio">Fittings</a></li>
+          <li><a href="#portfolio">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Industries</h4>
+        <ul>
+          <li><a href="#industries">Water Supply</a></li>
+          <li><a href="#industries">Agriculture</a></li>
+          <li><a href="#industries">Oil &amp; Gas</a></li>
+          <li><a href="#industries">Infrastructure</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2025 Mangalam HDPE Pipes. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
