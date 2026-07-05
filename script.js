@@ -122,11 +122,12 @@
     const images = [];
     const thumbButtons = thumbnailsContainer.querySelectorAll('.carousel__thumb');
     // Build image array from thumbnail src attributes,
-    // converting thumbnail URLs (w=200) to full-resolution (w=800)
+    // converting thumbnail URLs (w=200) to full-resolution (w=800),
+    // and local thumbnail paths (_thumb.jpg) to full-resolution (.jpg)
     thumbButtons.forEach(function (thumb) {
       const img = thumb.querySelector('img');
       if (img) {
-        const fullSrc = img.src.replace('w=200', 'w=800');
+        const fullSrc = img.src.replace('w=200', 'w=800').replace('_thumb.jpg', '.jpg');
         images.push(fullSrc);
       }
     });
